@@ -1,0 +1,46 @@
+{
+  "artifact": "m8_keep_strict_alignment",
+  "m8_run_dir": "runs/m8_official_style_100x500_dynamic_seed702_eval5001",
+  "keep_reproduced": {
+    "episodes": 100,
+    "mean": -195.1,
+    "sample_std": 65.2865,
+    "score_formula": "sum_t mean(rew.values()) in upstream evaluation.py"
+  },
+  "m8_audit": {
+    "episodes": 100,
+    "steps_unique": [
+      499
+    ],
+    "has_explicit_step_mean_reward_score": false,
+    "fallback_used": true,
+    "fallback_comparable_score_source": "legacy fallback: mean_agent_return; valid here because all 100 episodes record the same fixed 5 blue agents and per-agent returns are equal",
+    "agent_count_unique": [
+      5
+    ],
+    "agent_set_count": 1,
+    "fixed_active_agent_set_verified": true,
+    "per_agent_return_equal_verified": true,
+    "per_agent_total_matches_total_return": true,
+    "per_agent_mean_matches_mean_agent_return": true,
+    "mean_total_return": -33531.05,
+    "sample_std_total_return": 7323.795908722898,
+    "population_std_total_return": 7287.084921112145,
+    "mean_agent_return": -6706.21,
+    "sample_std_mean_agent_return": 1464.7591817445796,
+    "population_std_mean_agent_return": 1457.416984222429,
+    "median_mean_agent_return": -6642.0,
+    "min_mean_agent_return": -10798.0,
+    "max_mean_agent_return": -3923.0,
+    "mean_keep_comparable_score": -6706.21,
+    "sample_std_keep_comparable_score": 1464.7591817445796,
+    "population_std_keep_comparable_score": 1457.416984222429,
+    "max_invalid_action_rate": 0.0,
+    "max_mission_critical_block_rate": 0.0,
+    "mean_traffic_control_action_rate": 0.2,
+    "mean_intent_entropy": 1.737613863235781,
+    "mean_intent_probability_entropy": 1.7780501989133373,
+    "mean_intent_tiebreak_rate": 0.13427254509018036
+  },
+  "strict_conclusion": "M8 is safe/diagnosable but not competitive with KEEP under KEEP-style score aggregation."
+}

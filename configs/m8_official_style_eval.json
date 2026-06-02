@@ -1,0 +1,40 @@
+{
+  "algorithm_config": {
+    "action_selection_topk": 3,
+    "algorithm": "graph_hmarl",
+    "graph_mode": "dynamic",
+    "head_mode": "personalized",
+    "intent_selection_mode": "responsibility",
+    "intent_tiebreak_margin": 0.07,
+    "mediator_mode": "rule",
+    "preference_mode": "history_soft"
+  },
+  "checkpoint": "runs/m8_paper_table_confirm_train_graph_hmarl_graph_hmarl_personalized_dynamic_graph_history_pref_loss_tiebreak007_seed702/checkpoint.pt",
+  "episode_steps": 500,
+  "eval_scenario": "default_eval",
+  "eval_seed_start": 5001,
+  "m8_official_style_result": {
+    "episode_steps": 500,
+    "episodes": 100,
+    "max_invalid_action_rate": 0.0,
+    "max_mission_critical_block_rate": 0.0,
+    "max_return": -19615.0,
+    "mean_intent_entropy": 1.7376138632357812,
+    "mean_intent_prob_entropy": 1.7780501989133375,
+    "mean_intent_tiebreak_rate": 0.13427254509018002,
+    "mean_total_return": -33531.05,
+    "mean_traffic_control_action_rate": 0.2,
+    "median_return": -33210.0,
+    "min_return": -53990.0,
+    "return_std": 7287.085,
+    "run_id": "m8_official_style_100x500_dynamic_seed702_eval5001"
+  },
+  "official_style_episodes": 100,
+  "project_root": ".",
+  "run_order": [
+    "m8_official_style_smoke_1x500_dynamic_seed702_eval5001",
+    "m8_official_style_pilot_5x500_dynamic_seed702_eval5001",
+    "m8_official_style_100x500_dynamic_seed702_eval5001"
+  ],
+  "tag": "m8_official_style"
+}

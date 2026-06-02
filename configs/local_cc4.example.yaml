@@ -1,0 +1,5 @@
+# Copy this file to configs/local_cc4.yaml and edit for your machine.
+# Do not commit configs/local_cc4.yaml.
+cage4_root: /path/to/cage4
+pythonpath_extra:
+  - /path/to/cage4

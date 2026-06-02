@@ -1,0 +1,32 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+build/
+dist/
+*.egg-info/
+runs/
+logs/
+checkpoints/
+wandb/
+outputs/
+*.pt
+*.pth
+*.ckpt
+*.npz
+*.npy
+
+# Local CAGE4 configuration should not be committed directly.
+configs/local_cc4.yaml
+
+# Literature PDFs are not included in the public artifact branch unless license permits.
+*.pdf
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

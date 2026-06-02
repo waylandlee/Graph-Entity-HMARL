@@ -1,0 +1,97 @@
+# M7 论文预实验聚合摘要
+
+> 该文件汇总 M7 预实验结果，不作为最终论文结论。
+
+## 运行结果
+
+| Run ID | 类型 | 方法 | Train Seed | Eval Group | 场景 | Return | Invalid Rate | Intervention | Critical Block | TopK Replace | TopK Fallback | Pref Loss | Intent Entropy | Restore Rate |
+| --- | --- | --- | ---: | ---: | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| `m8_tiebreak_sensitivity_eval_graph_hmarl_graph_hmarl_dynamic_history_pref_loss_argmax_default_eval_train_seed703_eval_seed1701` | evaluation | graph_hmarl | 703 | 1701 | default_eval | -456.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 |  | 1.0261 | 0.0000 |
+| `m8_tiebreak_sensitivity_eval_graph_hmarl_graph_hmarl_dynamic_history_pref_loss_argmax_default_eval_train_seed703_eval_seed1702` | evaluation | graph_hmarl | 703 | 1702 | default_eval | -441.5000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 |  | 1.0211 | 0.0000 |
+| `m8_tiebreak_sensitivity_eval_graph_hmarl_graph_hmarl_dynamic_history_pref_loss_argmax_default_eval_train_seed703_eval_seed1703` | evaluation | graph_hmarl | 703 | 1703 | default_eval | -505.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 |  | 1.0248 | 0.0000 |
+| `m8_tiebreak_sensitivity_eval_graph_hmarl_graph_hmarl_dynamic_history_pref_loss_argmax_host_alert_order_perturb_train_seed703_eval_seed1701` | evaluation | graph_hmarl | 703 | 1701 | host_alert_order_perturb | -513.5000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 |  | 1.0293 | 0.0000 |
+| `m8_tiebreak_sensitivity_eval_graph_hmarl_graph_hmarl_dynamic_history_pref_loss_argmax_host_alert_order_perturb_train_seed703_eval_seed1702` | evaluation | graph_hmarl | 703 | 1702 | host_alert_order_perturb | -535.5000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 |  | 1.0300 | 0.0000 |
+| `m8_tiebreak_sensitivity_eval_graph_hmarl_graph_hmarl_dynamic_history_pref_loss_argmax_host_alert_order_perturb_train_seed703_eval_seed1703` | evaluation | graph_hmarl | 703 | 1703 | host_alert_order_perturb | -563.5000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 |  | 1.0291 | 0.0000 |
+| `m8_tiebreak_sensitivity_eval_graph_hmarl_graph_hmarl_dynamic_history_pref_loss_argmax_mission_preference_shift_train_seed703_eval_seed1701` | evaluation | graph_hmarl | 703 | 1701 | mission_preference_shift | -503.5000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 |  | 1.0086 | 0.0000 |
+| `m8_tiebreak_sensitivity_eval_graph_hmarl_graph_hmarl_dynamic_history_pref_loss_argmax_mission_preference_shift_train_seed703_eval_seed1702` | evaluation | graph_hmarl | 703 | 1702 | mission_preference_shift | -499.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 |  | 1.0062 | 0.0000 |
+| `m8_tiebreak_sensitivity_eval_graph_hmarl_graph_hmarl_dynamic_history_pref_loss_argmax_mission_preference_shift_train_seed703_eval_seed1703` | evaluation | graph_hmarl | 703 | 1703 | mission_preference_shift | -553.5000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 |  | 1.0074 | 0.0000 |
+| `m8_tiebreak_sensitivity_eval_graph_hmarl_graph_hmarl_dynamic_history_pref_loss_argmax_unseen_seed_eval_train_seed703_eval_seed1801` | evaluation | graph_hmarl | 703 | 1701 | unseen_seed_eval | -531.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 |  | 1.0409 | 0.0000 |
+| `m8_tiebreak_sensitivity_eval_graph_hmarl_graph_hmarl_dynamic_history_pref_loss_argmax_unseen_seed_eval_train_seed703_eval_seed1802` | evaluation | graph_hmarl | 703 | 1702 | unseen_seed_eval | -518.5000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 |  | 1.0388 | 0.0000 |
+| `m8_tiebreak_sensitivity_eval_graph_hmarl_graph_hmarl_dynamic_history_pref_loss_argmax_unseen_seed_eval_train_seed703_eval_seed1803` | evaluation | graph_hmarl | 703 | 1703 | unseen_seed_eval | -592.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 |  | 1.0358 | 0.0000 |
+| `m8_tiebreak_sensitivity_eval_graph_hmarl_graph_hmarl_dynamic_history_pref_loss_tiebreak003_default_eval_train_seed703_eval_seed1701` | evaluation | graph_hmarl | 703 | 1701 | default_eval | -502.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 |  | 1.3105 | 0.0000 |
+| `m8_tiebreak_sensitivity_eval_graph_hmarl_graph_hmarl_dynamic_history_pref_loss_tiebreak003_default_eval_train_seed703_eval_seed1702` | evaluation | graph_hmarl | 703 | 1702 | default_eval | -463.5000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 |  | 1.3105 | 0.0000 |
+| `m8_tiebreak_sensitivity_eval_graph_hmarl_graph_hmarl_dynamic_history_pref_loss_tiebreak003_default_eval_train_seed703_eval_seed1703` | evaluation | graph_hmarl | 703 | 1703 | default_eval | -450.5000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 |  | 1.3107 | 0.0000 |
+| `m8_tiebreak_sensitivity_eval_graph_hmarl_graph_hmarl_dynamic_history_pref_loss_tiebreak003_host_alert_order_perturb_train_seed703_eval_seed1701` | evaluation | graph_hmarl | 703 | 1701 | host_alert_order_perturb | -502.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 |  | 1.3123 | 0.0000 |
+| `m8_tiebreak_sensitivity_eval_graph_hmarl_graph_hmarl_dynamic_history_pref_loss_tiebreak003_host_alert_order_perturb_train_seed703_eval_seed1702` | evaluation | graph_hmarl | 703 | 1702 | host_alert_order_perturb | -463.5000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 |  | 1.3104 | 0.0000 |
+| `m8_tiebreak_sensitivity_eval_graph_hmarl_graph_hmarl_dynamic_history_pref_loss_tiebreak003_host_alert_order_perturb_train_seed703_eval_seed1703` | evaluation | graph_hmarl | 703 | 1703 | host_alert_order_perturb | -450.5000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 |  | 1.3102 | 0.0000 |
+| `m8_tiebreak_sensitivity_eval_graph_hmarl_graph_hmarl_dynamic_history_pref_loss_tiebreak003_mission_preference_shift_train_seed703_eval_seed1701` | evaluation | graph_hmarl | 703 | 1701 | mission_preference_shift | -414.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 |  | 1.3092 | 0.0000 |
+| `m8_tiebreak_sensitivity_eval_graph_hmarl_graph_hmarl_dynamic_history_pref_loss_tiebreak003_mission_preference_shift_train_seed703_eval_seed1702` | evaluation | graph_hmarl | 703 | 1702 | mission_preference_shift | -411.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 |  | 1.3092 | 0.0000 |
+| `m8_tiebreak_sensitivity_eval_graph_hmarl_graph_hmarl_dynamic_history_pref_loss_tiebreak003_mission_preference_shift_train_seed703_eval_seed1703` | evaluation | graph_hmarl | 703 | 1703 | mission_preference_shift | -409.5000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 |  | 1.3092 | 0.0004 |
+| `m8_tiebreak_sensitivity_eval_graph_hmarl_graph_hmarl_dynamic_history_pref_loss_tiebreak003_unseen_seed_eval_train_seed703_eval_seed1801` | evaluation | graph_hmarl | 703 | 1701 | unseen_seed_eval | -393.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 |  | 1.3162 | 0.0000 |
+| `m8_tiebreak_sensitivity_eval_graph_hmarl_graph_hmarl_dynamic_history_pref_loss_tiebreak003_unseen_seed_eval_train_seed703_eval_seed1802` | evaluation | graph_hmarl | 703 | 1702 | unseen_seed_eval | -409.5000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 |  | 1.3162 | 0.0000 |
+| `m8_tiebreak_sensitivity_eval_graph_hmarl_graph_hmarl_dynamic_history_pref_loss_tiebreak003_unseen_seed_eval_train_seed703_eval_seed1803` | evaluation | graph_hmarl | 703 | 1703 | unseen_seed_eval | -369.5000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 |  | 1.3143 | 0.0000 |
+| `m8_tiebreak_sensitivity_eval_graph_hmarl_graph_hmarl_dynamic_history_pref_loss_tiebreak007_default_eval_train_seed703_eval_seed1701` | evaluation | graph_hmarl | 703 | 1701 | default_eval | -502.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 |  | 1.3469 | 0.0000 |
+| `m8_tiebreak_sensitivity_eval_graph_hmarl_graph_hmarl_dynamic_history_pref_loss_tiebreak007_default_eval_train_seed703_eval_seed1702` | evaluation | graph_hmarl | 703 | 1702 | default_eval | -463.5000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 |  | 1.3422 | 0.0000 |
+| `m8_tiebreak_sensitivity_eval_graph_hmarl_graph_hmarl_dynamic_history_pref_loss_tiebreak007_default_eval_train_seed703_eval_seed1703` | evaluation | graph_hmarl | 703 | 1703 | default_eval | -450.5000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 |  | 1.3415 | 0.0000 |
+| `m8_tiebreak_sensitivity_eval_graph_hmarl_graph_hmarl_dynamic_history_pref_loss_tiebreak007_host_alert_order_perturb_train_seed703_eval_seed1701` | evaluation | graph_hmarl | 703 | 1701 | host_alert_order_perturb | -502.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 |  | 1.3494 | 0.0000 |
+| `m8_tiebreak_sensitivity_eval_graph_hmarl_graph_hmarl_dynamic_history_pref_loss_tiebreak007_host_alert_order_perturb_train_seed703_eval_seed1702` | evaluation | graph_hmarl | 703 | 1702 | host_alert_order_perturb | -463.5000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 |  | 1.3440 | 0.0000 |
+| `m8_tiebreak_sensitivity_eval_graph_hmarl_graph_hmarl_dynamic_history_pref_loss_tiebreak007_host_alert_order_perturb_train_seed703_eval_seed1703` | evaluation | graph_hmarl | 703 | 1703 | host_alert_order_perturb | -450.5000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 |  | 1.3448 | 0.0000 |
+| `m8_tiebreak_sensitivity_eval_graph_hmarl_graph_hmarl_dynamic_history_pref_loss_tiebreak007_mission_preference_shift_train_seed703_eval_seed1701` | evaluation | graph_hmarl | 703 | 1701 | mission_preference_shift | -414.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 |  | 1.3354 | 0.0000 |
+| `m8_tiebreak_sensitivity_eval_graph_hmarl_graph_hmarl_dynamic_history_pref_loss_tiebreak007_mission_preference_shift_train_seed703_eval_seed1702` | evaluation | graph_hmarl | 703 | 1702 | mission_preference_shift | -411.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 |  | 1.3316 | 0.0000 |
+| `m8_tiebreak_sensitivity_eval_graph_hmarl_graph_hmarl_dynamic_history_pref_loss_tiebreak007_mission_preference_shift_train_seed703_eval_seed1703` | evaluation | graph_hmarl | 703 | 1703 | mission_preference_shift | -409.5000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 |  | 1.3308 | 0.0004 |
+| `m8_tiebreak_sensitivity_eval_graph_hmarl_graph_hmarl_dynamic_history_pref_loss_tiebreak007_unseen_seed_eval_train_seed703_eval_seed1801` | evaluation | graph_hmarl | 703 | 1701 | unseen_seed_eval | -396.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 |  | 1.3568 | 0.0000 |
+| `m8_tiebreak_sensitivity_eval_graph_hmarl_graph_hmarl_dynamic_history_pref_loss_tiebreak007_unseen_seed_eval_train_seed703_eval_seed1802` | evaluation | graph_hmarl | 703 | 1702 | unseen_seed_eval | -412.5000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 |  | 1.3580 | 0.0000 |
+| `m8_tiebreak_sensitivity_eval_graph_hmarl_graph_hmarl_dynamic_history_pref_loss_tiebreak007_unseen_seed_eval_train_seed703_eval_seed1803` | evaluation | graph_hmarl | 703 | 1703 | unseen_seed_eval | -372.5000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 |  | 1.3600 | 0.0000 |
+| `m8_tiebreak_sensitivity_eval_graph_hmarl_graph_hmarl_dynamic_history_pref_loss_tiebreak012_default_eval_train_seed703_eval_seed1701` | evaluation | graph_hmarl | 703 | 1701 | default_eval | -502.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 |  | 1.3122 | 0.0000 |
+| `m8_tiebreak_sensitivity_eval_graph_hmarl_graph_hmarl_dynamic_history_pref_loss_tiebreak012_default_eval_train_seed703_eval_seed1702` | evaluation | graph_hmarl | 703 | 1702 | default_eval | -463.5000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 |  | 1.3122 | 0.0000 |
+| `m8_tiebreak_sensitivity_eval_graph_hmarl_graph_hmarl_dynamic_history_pref_loss_tiebreak012_default_eval_train_seed703_eval_seed1703` | evaluation | graph_hmarl | 703 | 1703 | default_eval | -450.5000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 |  | 1.3122 | 0.0000 |
+| `m8_tiebreak_sensitivity_eval_graph_hmarl_graph_hmarl_dynamic_history_pref_loss_tiebreak012_host_alert_order_perturb_train_seed703_eval_seed1701` | evaluation | graph_hmarl | 703 | 1701 | host_alert_order_perturb | -502.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 |  | 1.3122 | 0.0000 |
+| `m8_tiebreak_sensitivity_eval_graph_hmarl_graph_hmarl_dynamic_history_pref_loss_tiebreak012_host_alert_order_perturb_train_seed703_eval_seed1702` | evaluation | graph_hmarl | 703 | 1702 | host_alert_order_perturb | -463.5000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 |  | 1.3122 | 0.0000 |
+| `m8_tiebreak_sensitivity_eval_graph_hmarl_graph_hmarl_dynamic_history_pref_loss_tiebreak012_host_alert_order_perturb_train_seed703_eval_seed1703` | evaluation | graph_hmarl | 703 | 1703 | host_alert_order_perturb | -450.5000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 |  | 1.3122 | 0.0000 |
+| `m8_tiebreak_sensitivity_eval_graph_hmarl_graph_hmarl_dynamic_history_pref_loss_tiebreak012_mission_preference_shift_train_seed703_eval_seed1701` | evaluation | graph_hmarl | 703 | 1701 | mission_preference_shift | -414.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 |  | 1.4002 | 0.0000 |
+| `m8_tiebreak_sensitivity_eval_graph_hmarl_graph_hmarl_dynamic_history_pref_loss_tiebreak012_mission_preference_shift_train_seed703_eval_seed1702` | evaluation | graph_hmarl | 703 | 1702 | mission_preference_shift | -411.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 |  | 1.4006 | 0.0000 |
+| `m8_tiebreak_sensitivity_eval_graph_hmarl_graph_hmarl_dynamic_history_pref_loss_tiebreak012_mission_preference_shift_train_seed703_eval_seed1703` | evaluation | graph_hmarl | 703 | 1703 | mission_preference_shift | -409.5000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 |  | 1.4001 | 0.0004 |
+| `m8_tiebreak_sensitivity_eval_graph_hmarl_graph_hmarl_dynamic_history_pref_loss_tiebreak012_unseen_seed_eval_train_seed703_eval_seed1801` | evaluation | graph_hmarl | 703 | 1701 | unseen_seed_eval | -396.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 |  | 1.3122 | 0.0000 |
+| `m8_tiebreak_sensitivity_eval_graph_hmarl_graph_hmarl_dynamic_history_pref_loss_tiebreak012_unseen_seed_eval_train_seed703_eval_seed1802` | evaluation | graph_hmarl | 703 | 1702 | unseen_seed_eval | -412.5000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 |  | 1.3122 | 0.0000 |
+| `m8_tiebreak_sensitivity_eval_graph_hmarl_graph_hmarl_dynamic_history_pref_loss_tiebreak012_unseen_seed_eval_train_seed703_eval_seed1803` | evaluation | graph_hmarl | 703 | 1703 | unseen_seed_eval | -372.5000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 |  | 1.3122 | 0.0000 |
+
+## 泛化 Gap
+
+| 方法 | Train Seed | Eval Group | 消融 | 场景 | Default Return | Scenario Return | Gap | Relative Gap |
+| --- | ---: | ---: | --- | --- | ---: | ---: | ---: | ---: |
+| graph_hmarl | 703 | 1701 | graph_hmarl_dynamic_history_pref_loss_argmax | host_alert_order_perturb | -456.0000 | -513.5000 | 57.5000 | 0.1261 |
+| graph_hmarl | 703 | 1701 | graph_hmarl_dynamic_history_pref_loss_argmax | mission_preference_shift | -456.0000 | -503.5000 | 47.5000 | 0.1042 |
+| graph_hmarl | 703 | 1701 | graph_hmarl_dynamic_history_pref_loss_argmax | unseen_seed_eval | -456.0000 | -531.0000 | 75.0000 | 0.1645 |
+| graph_hmarl | 703 | 1702 | graph_hmarl_dynamic_history_pref_loss_argmax | host_alert_order_perturb | -441.5000 | -535.5000 | 94.0000 | 0.2129 |
+| graph_hmarl | 703 | 1702 | graph_hmarl_dynamic_history_pref_loss_argmax | mission_preference_shift | -441.5000 | -499.0000 | 57.5000 | 0.1302 |
+| graph_hmarl | 703 | 1702 | graph_hmarl_dynamic_history_pref_loss_argmax | unseen_seed_eval | -441.5000 | -518.5000 | 77.0000 | 0.1744 |
+| graph_hmarl | 703 | 1703 | graph_hmarl_dynamic_history_pref_loss_argmax | host_alert_order_perturb | -505.0000 | -563.5000 | 58.5000 | 0.1158 |
+| graph_hmarl | 703 | 1703 | graph_hmarl_dynamic_history_pref_loss_argmax | mission_preference_shift | -505.0000 | -553.5000 | 48.5000 | 0.0960 |
+| graph_hmarl | 703 | 1703 | graph_hmarl_dynamic_history_pref_loss_argmax | unseen_seed_eval | -505.0000 | -592.0000 | 87.0000 | 0.1723 |
+| graph_hmarl | 703 | 1701 | graph_hmarl_dynamic_history_pref_loss_tiebreak003 | host_alert_order_perturb | -502.0000 | -502.0000 | 0.0000 | 0.0000 |
+| graph_hmarl | 703 | 1701 | graph_hmarl_dynamic_history_pref_loss_tiebreak003 | mission_preference_shift | -502.0000 | -414.0000 | -88.0000 | -0.1753 |
+| graph_hmarl | 703 | 1701 | graph_hmarl_dynamic_history_pref_loss_tiebreak003 | unseen_seed_eval | -502.0000 | -393.0000 | -109.0000 | -0.2171 |
+| graph_hmarl | 703 | 1702 | graph_hmarl_dynamic_history_pref_loss_tiebreak003 | host_alert_order_perturb | -463.5000 | -463.5000 | 0.0000 | 0.0000 |
+| graph_hmarl | 703 | 1702 | graph_hmarl_dynamic_history_pref_loss_tiebreak003 | mission_preference_shift | -463.5000 | -411.0000 | -52.5000 | -0.1133 |
+| graph_hmarl | 703 | 1702 | graph_hmarl_dynamic_history_pref_loss_tiebreak003 | unseen_seed_eval | -463.5000 | -409.5000 | -54.0000 | -0.1165 |
+| graph_hmarl | 703 | 1703 | graph_hmarl_dynamic_history_pref_loss_tiebreak003 | host_alert_order_perturb | -450.5000 | -450.5000 | 0.0000 | 0.0000 |
+| graph_hmarl | 703 | 1703 | graph_hmarl_dynamic_history_pref_loss_tiebreak003 | mission_preference_shift | -450.5000 | -409.5000 | -41.0000 | -0.0910 |
+| graph_hmarl | 703 | 1703 | graph_hmarl_dynamic_history_pref_loss_tiebreak003 | unseen_seed_eval | -450.5000 | -369.5000 | -81.0000 | -0.1798 |
+| graph_hmarl | 703 | 1701 | graph_hmarl_dynamic_history_pref_loss_tiebreak007 | host_alert_order_perturb | -502.0000 | -502.0000 | 0.0000 | 0.0000 |
+| graph_hmarl | 703 | 1701 | graph_hmarl_dynamic_history_pref_loss_tiebreak007 | mission_preference_shift | -502.0000 | -414.0000 | -88.0000 | -0.1753 |
+| graph_hmarl | 703 | 1701 | graph_hmarl_dynamic_history_pref_loss_tiebreak007 | unseen_seed_eval | -502.0000 | -396.0000 | -106.0000 | -0.2112 |
+| graph_hmarl | 703 | 1702 | graph_hmarl_dynamic_history_pref_loss_tiebreak007 | host_alert_order_perturb | -463.5000 | -463.5000 | 0.0000 | 0.0000 |
+| graph_hmarl | 703 | 1702 | graph_hmarl_dynamic_history_pref_loss_tiebreak007 | mission_preference_shift | -463.5000 | -411.0000 | -52.5000 | -0.1133 |
+| graph_hmarl | 703 | 1702 | graph_hmarl_dynamic_history_pref_loss_tiebreak007 | unseen_seed_eval | -463.5000 | -412.5000 | -51.0000 | -0.1100 |
+| graph_hmarl | 703 | 1703 | graph_hmarl_dynamic_history_pref_loss_tiebreak007 | host_alert_order_perturb | -450.5000 | -450.5000 | 0.0000 | 0.0000 |
+| graph_hmarl | 703 | 1703 | graph_hmarl_dynamic_history_pref_loss_tiebreak007 | mission_preference_shift | -450.5000 | -409.5000 | -41.0000 | -0.0910 |
+| graph_hmarl | 703 | 1703 | graph_hmarl_dynamic_history_pref_loss_tiebreak007 | unseen_seed_eval | -450.5000 | -372.5000 | -78.0000 | -0.1731 |
+| graph_hmarl | 703 | 1701 | graph_hmarl_dynamic_history_pref_loss_tiebreak012 | host_alert_order_perturb | -502.0000 | -502.0000 | 0.0000 | 0.0000 |
+| graph_hmarl | 703 | 1701 | graph_hmarl_dynamic_history_pref_loss_tiebreak012 | mission_preference_shift | -502.0000 | -414.0000 | -88.0000 | -0.1753 |
+| graph_hmarl | 703 | 1701 | graph_hmarl_dynamic_history_pref_loss_tiebreak012 | unseen_seed_eval | -502.0000 | -396.0000 | -106.0000 | -0.2112 |
+| graph_hmarl | 703 | 1702 | graph_hmarl_dynamic_history_pref_loss_tiebreak012 | host_alert_order_perturb | -463.5000 | -463.5000 | 0.0000 | 0.0000 |
+| graph_hmarl | 703 | 1702 | graph_hmarl_dynamic_history_pref_loss_tiebreak012 | mission_preference_shift | -463.5000 | -411.0000 | -52.5000 | -0.1133 |
+| graph_hmarl | 703 | 1702 | graph_hmarl_dynamic_history_pref_loss_tiebreak012 | unseen_seed_eval | -463.5000 | -412.5000 | -51.0000 | -0.1100 |
+| graph_hmarl | 703 | 1703 | graph_hmarl_dynamic_history_pref_loss_tiebreak012 | host_alert_order_perturb | -450.5000 | -450.5000 | 0.0000 | 0.0000 |
+| graph_hmarl | 703 | 1703 | graph_hmarl_dynamic_history_pref_loss_tiebreak012 | mission_preference_shift | -450.5000 | -409.5000 | -41.0000 | -0.0910 |
+| graph_hmarl | 703 | 1703 | graph_hmarl_dynamic_history_pref_loss_tiebreak012 | unseen_seed_eval | -450.5000 | -372.5000 | -78.0000 | -0.1731 |

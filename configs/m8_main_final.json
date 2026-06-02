@@ -1,0 +1,132 @@
+{
+  "project_root": ".",
+  "out_dir": "runs",
+  "tag": "m8_main_final",
+  "algorithms": [
+    "sleep",
+    "random",
+    "rule"
+  ],
+  "seeds": [
+    701,
+    702,
+    703,
+    704,
+    705
+  ],
+  "eval_seed_groups": [
+    1701,
+    1702,
+    1703,
+    1704,
+    1705
+  ],
+  "scenario_eval_seed_offsets": {
+    "unseen_seed_eval": 100
+  },
+  "eval_scenarios": [
+    "default_eval",
+    "unseen_seed_eval",
+    "host_alert_order_perturb",
+    "mission_preference_shift"
+  ],
+  "learning_budget": {
+    "updates": 40,
+    "rollout_steps": 32,
+    "episode_steps": 100,
+    "eval_episodes": 20
+  },
+  "baseline_budget": {
+    "episodes": 40,
+    "episode_steps": 100
+  },
+  "limit_overrides": {
+    "updates": 1,
+    "rollout_steps": 2,
+    "episode_steps": 5,
+    "eval_episodes": 1,
+    "baseline_episodes": 1
+  },
+  "experiments": [
+    {
+      "name": "flat_mappo_no_preference",
+      "algorithm": "mappo",
+      "preference_mode": "none",
+      "head_mode": "shared",
+      "mediator_mode": "none"
+    },
+    {
+      "name": "flat_hmarl_shared_no_preference",
+      "algorithm": "hmarl",
+      "preference_mode": "none",
+      "head_mode": "shared",
+      "mediator_mode": "none"
+    },
+    {
+      "name": "entity_lite_hmarl_personalized_history_pref_loss_tiebreak007",
+      "algorithm": "hmarl",
+      "preference_mode": "history_soft",
+      "head_mode": "personalized",
+      "mediator_mode": "rule",
+      "pref_loss_coef": 0.05,
+      "intent_selection_mode": "responsibility",
+      "intent_tiebreak_margin": 0.07
+    },
+    {
+      "name": "graph_hmarl_shared_dynamic_history_pref_loss",
+      "algorithm": "graph_hmarl",
+      "preference_mode": "history_soft",
+      "head_mode": "shared",
+      "mediator_mode": "rule",
+      "graph_mode": "dynamic",
+      "graph_encoder": "simple",
+      "pref_loss_coef": 0.05
+    },
+    {
+      "name": "graph_hmarl_personalized_dynamic_no_preference",
+      "algorithm": "graph_hmarl",
+      "preference_mode": "none",
+      "head_mode": "personalized",
+      "mediator_mode": "none",
+      "graph_mode": "dynamic",
+      "graph_encoder": "simple"
+    },
+    {
+      "name": "graph_hmarl_personalized_entity_lite_history_pref_loss_tiebreak007",
+      "algorithm": "graph_hmarl",
+      "preference_mode": "history_soft",
+      "head_mode": "personalized",
+      "mediator_mode": "rule",
+      "graph_mode": "entity_lite",
+      "graph_encoder": "simple",
+      "pref_loss_coef": 0.05,
+      "intent_selection_mode": "responsibility",
+      "intent_tiebreak_margin": 0.07
+    },
+    {
+      "name": "graph_hmarl_personalized_static_graph_history_pref_loss_tiebreak007",
+      "algorithm": "graph_hmarl",
+      "preference_mode": "history_soft",
+      "head_mode": "personalized",
+      "mediator_mode": "rule",
+      "graph_mode": "static",
+      "graph_encoder": "simple",
+      "pref_loss_coef": 0.05,
+      "intent_selection_mode": "responsibility",
+      "intent_tiebreak_margin": 0.07
+    },
+    {
+      "name": "graph_hmarl_personalized_dynamic_graph_history_pref_loss_tiebreak007",
+      "algorithm": "graph_hmarl",
+      "preference_mode": "history_soft",
+      "head_mode": "personalized",
+      "mediator_mode": "rule",
+      "graph_mode": "dynamic",
+      "graph_encoder": "simple",
+      "pref_loss_coef": 0.05,
+      "intent_selection_mode": "responsibility",
+      "intent_tiebreak_margin": 0.07
+    }
+  ],
+  "ablations": []
+}
