@@ -1,0 +1,14 @@
+name: cc4
+channels:
+  - pytorch
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  - git
+  - numpy
+  - pytorch
+  - pip:
+      - pytest
+      - -e .

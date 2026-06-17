@@ -1,0 +1,117 @@
+{
+  "tag": "m8_s4_c2_low_override_selected_type_sweep",
+  "checkpoint": "runs/m8_paper_table_confirm_train_graph_hmarl_graph_hmarl_personalized_dynamic_graph_history_pref_loss_tiebreak007_seed702/checkpoint.pt",
+  "train_seed": 702,
+  "out_dir": "/home/waylandlee/research-proposal/cage4-eahmarl/runs",
+  "episodes": 1,
+  "episode_steps": 500,
+  "record_intents": false,
+  "preference_mode": "history_soft",
+  "head_mode": "personalized",
+  "mediator_mode": "scenario4_rule",
+  "graph_mode": "dynamic",
+  "intent_selection_mode": "responsibility",
+  "intent_tiebreak_margin": 0.07,
+  "action_selection_topk": 3,
+  "eval_seed_groups": [1706],
+  "scenario_eval_seed_offsets": {
+    "unseen_seed_eval": 100
+  },
+  "eval_scenarios": [
+    "default_eval",
+    "mission_preference_shift",
+    "unseen_seed_eval"
+  ],
+  "variants": [
+    {
+      "name": "s4_c2_sel_sm",
+      "mediator_mode": "scenario4_rule",
+      "scenario4_topology_mask_mode": "off",
+      "scenario4_role_prior_coef": 0.0,
+      "scenario4_hybrid_proposal": "rule",
+      "scenario4_hybrid_override_mode": "restore_remove_when_selected_type",
+      "scenario4_hybrid_action_types": "Remove,Restore",
+      "scenario4_hybrid_policy_idle_types": "Sleep,Monitor"
+    },
+    {
+      "name": "s4_c2_sel_sma",
+      "mediator_mode": "scenario4_rule",
+      "scenario4_topology_mask_mode": "off",
+      "scenario4_role_prior_coef": 0.0,
+      "scenario4_hybrid_proposal": "rule",
+      "scenario4_hybrid_override_mode": "restore_remove_when_selected_type",
+      "scenario4_hybrid_action_types": "Remove,Restore",
+      "scenario4_hybrid_policy_idle_types": "Sleep,Monitor,Analyse"
+    },
+    {
+      "name": "s4_c2_sel_sma_deploy",
+      "mediator_mode": "scenario4_rule",
+      "scenario4_topology_mask_mode": "off",
+      "scenario4_role_prior_coef": 0.0,
+      "scenario4_hybrid_proposal": "rule",
+      "scenario4_hybrid_override_mode": "restore_remove_when_selected_type",
+      "scenario4_hybrid_action_types": "Remove,Restore",
+      "scenario4_hybrid_policy_idle_types": "Sleep,Monitor,Analyse,DeployDecoy"
+    },
+    {
+      "name": "s4_c2_sel_sma_allow",
+      "mediator_mode": "scenario4_rule",
+      "scenario4_topology_mask_mode": "off",
+      "scenario4_role_prior_coef": 0.0,
+      "scenario4_hybrid_proposal": "rule",
+      "scenario4_hybrid_override_mode": "restore_remove_when_selected_type",
+      "scenario4_hybrid_action_types": "Remove,Restore",
+      "scenario4_hybrid_policy_idle_types": "Sleep,Monitor,Analyse,AllowTrafficZone"
+    },
+    {
+      "name": "s4_c2_sel_sma_remove",
+      "mediator_mode": "scenario4_rule",
+      "scenario4_topology_mask_mode": "off",
+      "scenario4_role_prior_coef": 0.0,
+      "scenario4_hybrid_proposal": "rule",
+      "scenario4_hybrid_override_mode": "restore_remove_when_selected_type",
+      "scenario4_hybrid_action_types": "Remove,Restore",
+      "scenario4_hybrid_policy_idle_types": "Sleep,Monitor,Analyse,Remove"
+    },
+    {
+      "name": "s4_c2_sel_sma_allow_deploy",
+      "mediator_mode": "scenario4_rule",
+      "scenario4_topology_mask_mode": "off",
+      "scenario4_role_prior_coef": 0.0,
+      "scenario4_hybrid_proposal": "rule",
+      "scenario4_hybrid_override_mode": "restore_remove_when_selected_type",
+      "scenario4_hybrid_action_types": "Remove,Restore",
+      "scenario4_hybrid_policy_idle_types": "Sleep,Monitor,Analyse,AllowTrafficZone,DeployDecoy"
+    },
+    {
+      "name": "s4_c2_sel_sma_allow_remove",
+      "mediator_mode": "scenario4_rule",
+      "scenario4_topology_mask_mode": "off",
+      "scenario4_role_prior_coef": 0.0,
+      "scenario4_hybrid_proposal": "rule",
+      "scenario4_hybrid_override_mode": "restore_remove_when_selected_type",
+      "scenario4_hybrid_action_types": "Remove,Restore",
+      "scenario4_hybrid_policy_idle_types": "Sleep,Monitor,Analyse,AllowTrafficZone,Remove"
+    },
+    {
+      "name": "s4_c2_sel_sma_deploy_remove",
+      "mediator_mode": "scenario4_rule",
+      "scenario4_topology_mask_mode": "off",
+      "scenario4_role_prior_coef": 0.0,
+      "scenario4_hybrid_proposal": "rule",
+      "scenario4_hybrid_override_mode": "restore_remove_when_selected_type",
+      "scenario4_hybrid_action_types": "Remove,Restore",
+      "scenario4_hybrid_policy_idle_types": "Sleep,Monitor,Analyse,DeployDecoy,Remove"
+    },
+    {
+      "name": "s4_c2_sel_sma_allow_deploy_remove",
+      "mediator_mode": "scenario4_rule",
+      "scenario4_topology_mask_mode": "off",
+      "scenario4_role_prior_coef": 0.0,
+      "scenario4_hybrid_proposal": "rule",
+      "scenario4_hybrid_override_mode": "restore_remove_when_selected_type",
+      "scenario4_hybrid_action_types": "Remove,Restore",
+      "scenario4_hybrid_policy_idle_types": "Sleep,Monitor,Analyse,AllowTrafficZone,DeployDecoy,Remove"
+    }
+  ]
+}

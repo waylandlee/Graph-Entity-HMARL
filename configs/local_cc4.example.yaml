@@ -1,0 +1,30 @@
+# Copy this file to configs/local_cc4.yaml and edit paths for your machine.
+# configs/local_cc4.yaml is intentionally ignored by Git.
+
+cage4_root: /path/to/cage4
+project_root: /path/to/cage4-eahmarl
+conda_env: cc4
+
+scenario:
+  steps: 500
+  wrapper: BlueEnterpriseWrapper
+  blue_agent_class: SleepAgent
+  green_agent_class: EnterpriseGreenAgent
+  red_agent_class: FiniteStateRedAgent
+  pad_spaces: false
+
+runtime:
+  seed: 123
+  agents:
+    - blue_agent_0
+    - blue_agent_1
+    - blue_agent_2
+    - blue_agent_3
+    - blue_agent_4
+  message_bits: 8
+
+logging:
+  output_dir: runs
+  save_jsonl: true
+  save_csv: true
+  save_action_catalog: true

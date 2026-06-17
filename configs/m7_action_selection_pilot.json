@@ -1,0 +1,53 @@
+{
+  "project_root": "/home/waylandlee/research-proposal/cage4-eahmarl",
+  "out_dir": "/home/waylandlee/research-proposal/cage4-eahmarl/runs",
+  "tag": "m7_action_selection_pilot",
+  "algorithms": [],
+  "seeds": [701],
+  "eval_seed_groups": [1701, 1702, 1703],
+  "eval_scenarios": [
+    "default_eval",
+    "host_alert_order_perturb"
+  ],
+  "learning_budget": {
+    "updates": 10,
+    "rollout_steps": 16,
+    "episode_steps": 50,
+    "eval_episodes": 1
+  },
+  "baseline_budget": {
+    "episodes": 1,
+    "episode_steps": 50
+  },
+  "limit_overrides": {
+    "updates": 1,
+    "rollout_steps": 2,
+    "episode_steps": 5,
+    "eval_episodes": 1,
+    "baseline_episodes": 1
+  },
+  "experiments": [
+    {
+      "name": "graph_hmarl_personalized_history_current",
+      "algorithm": "graph_hmarl",
+      "preference_mode": "history_legacy",
+      "head_mode": "personalized",
+      "mediator_mode": "rule"
+    },
+    {
+      "name": "graph_hmarl_personalized_history_hard_guard",
+      "algorithm": "graph_hmarl",
+      "preference_mode": "history",
+      "head_mode": "personalized",
+      "mediator_mode": "rule"
+    },
+    {
+      "name": "graph_hmarl_personalized_history_soft_penalty",
+      "algorithm": "graph_hmarl",
+      "preference_mode": "history_soft",
+      "head_mode": "personalized",
+      "mediator_mode": "rule"
+    }
+  ],
+  "ablations": []
+}

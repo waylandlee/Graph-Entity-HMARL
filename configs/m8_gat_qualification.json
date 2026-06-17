@@ -1,0 +1,65 @@
+{
+  "project_root": "/home/waylandlee/research-proposal/cage4-eahmarl",
+  "out_dir": "/home/waylandlee/research-proposal/cage4-eahmarl/runs",
+  "tag": "m8_gat_qualification",
+  "algorithms": [],
+  "seeds": [701, 702],
+  "eval_seed_groups": [1701, 1702],
+  "scenario_eval_seed_offsets": {
+    "unseen_seed_eval": 100
+  },
+  "eval_scenarios": [
+    "default_eval",
+    "unseen_seed_eval",
+    "host_alert_order_perturb",
+    "mission_preference_shift"
+  ],
+  "learning_budget": {
+    "updates": 20,
+    "rollout_steps": 32,
+    "episode_steps": 100,
+    "eval_episodes": 10
+  },
+  "baseline_budget": {
+    "episodes": 1,
+    "episode_steps": 100
+  },
+  "limit_overrides": {
+    "updates": 1,
+    "rollout_steps": 2,
+    "episode_steps": 5,
+    "eval_episodes": 1,
+    "baseline_episodes": 1
+  },
+  "experiments": [
+    {
+      "name": "graph_hmarl_personalized_dynamic_simple_history_pref_loss_tiebreak007",
+      "algorithm": "graph_hmarl",
+      "preference_mode": "history_soft",
+      "head_mode": "personalized",
+      "mediator_mode": "rule",
+      "graph_mode": "dynamic",
+      "graph_encoder": "simple",
+      "graph_heads": 4,
+      "graph_rounds": 1,
+      "pref_loss_coef": 0.05,
+      "intent_selection_mode": "responsibility",
+      "intent_tiebreak_margin": 0.07
+    },
+    {
+      "name": "graph_hmarl_personalized_dynamic_gat_history_pref_loss_tiebreak007",
+      "algorithm": "graph_hmarl",
+      "preference_mode": "history_soft",
+      "head_mode": "personalized",
+      "mediator_mode": "rule",
+      "graph_mode": "dynamic",
+      "graph_encoder": "gat",
+      "graph_heads": 4,
+      "graph_rounds": 1,
+      "pref_loss_coef": 0.05,
+      "intent_selection_mode": "responsibility",
+      "intent_tiebreak_margin": 0.07
+    }
+  ],
+  "ablations": []
+}

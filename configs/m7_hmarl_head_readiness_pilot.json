@@ -1,0 +1,66 @@
+{
+  "project_root": "/home/waylandlee/research-proposal/cage4-eahmarl",
+  "out_dir": "/home/waylandlee/research-proposal/cage4-eahmarl/runs",
+  "tag": "m7_hmarl_head_readiness_pilot",
+  "algorithms": [],
+  "seeds": [701],
+  "eval_seed_groups": [1701, 1702, 1703],
+  "eval_scenarios": [
+    "default_eval",
+    "host_alert_order_perturb"
+  ],
+  "learning_budget": {
+    "updates": 10,
+    "rollout_steps": 16,
+    "episode_steps": 50,
+    "eval_episodes": 1
+  },
+  "baseline_budget": {
+    "episodes": 1,
+    "episode_steps": 50
+  },
+  "limit_overrides": {
+    "updates": 1,
+    "rollout_steps": 2,
+    "episode_steps": 5,
+    "eval_episodes": 1,
+    "baseline_episodes": 1
+  },
+  "experiments": [
+    {
+      "name": "hmarl_shared_history_pref_loss_coef_005",
+      "algorithm": "hmarl",
+      "preference_mode": "history_soft",
+      "head_mode": "shared",
+      "mediator_mode": "rule",
+      "pref_loss_coef": 0.05
+    },
+    {
+      "name": "hmarl_personalized_history_pref_loss_coef_005",
+      "algorithm": "hmarl",
+      "preference_mode": "history_soft",
+      "head_mode": "personalized",
+      "mediator_mode": "rule",
+      "pref_loss_coef": 0.05
+    },
+    {
+      "name": "graph_hmarl_shared_dynamic_history_pref_loss_coef_005",
+      "algorithm": "graph_hmarl",
+      "preference_mode": "history_soft",
+      "head_mode": "shared",
+      "mediator_mode": "rule",
+      "graph_mode": "dynamic",
+      "pref_loss_coef": 0.05
+    },
+    {
+      "name": "graph_hmarl_personalized_dynamic_history_pref_loss_coef_005",
+      "algorithm": "graph_hmarl",
+      "preference_mode": "history_soft",
+      "head_mode": "personalized",
+      "mediator_mode": "rule",
+      "graph_mode": "dynamic",
+      "pref_loss_coef": 0.05
+    }
+  ],
+  "ablations": []
+}

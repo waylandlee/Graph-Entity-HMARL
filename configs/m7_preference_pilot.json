@@ -1,0 +1,67 @@
+{
+  "project_root": "/home/waylandlee/research-proposal/cage4-eahmarl",
+  "out_dir": "/home/waylandlee/research-proposal/cage4-eahmarl/runs",
+  "tag": "m7_preference_pilot",
+  "algorithms": [],
+  "seeds": [701],
+  "eval_seed_groups": [1701, 1702, 1703],
+  "eval_scenarios": [
+    "default_eval",
+    "host_alert_order_perturb"
+  ],
+  "learning_budget": {
+    "updates": 10,
+    "rollout_steps": 16,
+    "episode_steps": 50,
+    "eval_episodes": 1
+  },
+  "baseline_budget": {
+    "episodes": 1,
+    "episode_steps": 50
+  },
+  "limit_overrides": {
+    "updates": 1,
+    "rollout_steps": 2,
+    "episode_steps": 5,
+    "eval_episodes": 1,
+    "baseline_episodes": 1
+  },
+  "experiments": [
+    {
+      "name": "hmarl_shared_none",
+      "algorithm": "hmarl",
+      "preference_mode": "none",
+      "head_mode": "shared",
+      "mediator_mode": "none"
+    },
+    {
+      "name": "hmarl_personalized_static",
+      "algorithm": "hmarl",
+      "preference_mode": "static",
+      "head_mode": "personalized",
+      "mediator_mode": "none"
+    },
+    {
+      "name": "graph_hmarl_shared_static",
+      "algorithm": "graph_hmarl",
+      "preference_mode": "static",
+      "head_mode": "shared",
+      "mediator_mode": "none"
+    },
+    {
+      "name": "graph_hmarl_personalized_static",
+      "algorithm": "graph_hmarl",
+      "preference_mode": "static",
+      "head_mode": "personalized",
+      "mediator_mode": "none"
+    },
+    {
+      "name": "graph_hmarl_personalized_history",
+      "algorithm": "graph_hmarl",
+      "preference_mode": "history",
+      "head_mode": "personalized",
+      "mediator_mode": "rule"
+    }
+  ],
+  "ablations": []
+}

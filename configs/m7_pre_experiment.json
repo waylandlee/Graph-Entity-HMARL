@@ -1,0 +1,62 @@
+{
+  "project_root": "/home/waylandlee/research-proposal/cage4-eahmarl",
+  "out_dir": "/home/waylandlee/research-proposal/cage4-eahmarl/runs",
+  "tag": "m7",
+  "algorithms": ["mappo", "hmarl", "graph_hmarl", "sleep", "random", "rule"],
+  "seeds": [701, 702, 703],
+  "eval_scenarios": [
+    "default_eval",
+    "unseen_seed_eval",
+    "host_alert_order_perturb",
+    "mission_preference_shift"
+  ],
+  "learning_budget": {
+    "updates": 30,
+    "rollout_steps": 32,
+    "episode_steps": 100,
+    "eval_episodes": 10
+  },
+  "baseline_budget": {
+    "episodes": 20,
+    "episode_steps": 100
+  },
+  "limit_overrides": {
+    "updates": 1,
+    "rollout_steps": 2,
+    "episode_steps": 5,
+    "eval_episodes": 1,
+    "baseline_episodes": 1
+  },
+  "ablations": [
+    {
+      "name": "flat_mappo",
+      "algorithm": "mappo",
+      "preference_mode": "none",
+      "mediator_mode": "none"
+    },
+    {
+      "name": "flat_hmarl",
+      "algorithm": "hmarl",
+      "preference_mode": "none",
+      "mediator_mode": "none"
+    },
+    {
+      "name": "graph_hmarl_no_preference",
+      "algorithm": "graph_hmarl",
+      "preference_mode": "none",
+      "mediator_mode": "none"
+    },
+    {
+      "name": "graph_hmarl_static_preference",
+      "algorithm": "graph_hmarl",
+      "preference_mode": "static",
+      "mediator_mode": "none"
+    },
+    {
+      "name": "graph_hmarl_static_preference_mediator",
+      "algorithm": "graph_hmarl",
+      "preference_mode": "static",
+      "mediator_mode": "rule"
+    }
+  ]
+}

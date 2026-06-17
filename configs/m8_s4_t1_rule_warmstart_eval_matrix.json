@@ -1,0 +1,34 @@
+{
+  "tag": "m8_s4_t1_rule_warmstart_eval_matrix",
+  "checkpoint": "runs/m8_s4_t1_rule_guided_warmstart_gate_1x500_seed2201/checkpoint.pt",
+  "train_seed": 2201,
+  "out_dir": "/home/waylandlee/research-proposal/cage4-eahmarl/runs",
+  "episodes": 2,
+  "episode_steps": 500,
+  "record_intents": false,
+  "preference_mode": "history_soft",
+  "head_mode": "personalized",
+  "mediator_mode": "scenario4_rule",
+  "graph_mode": "dynamic",
+  "intent_selection_mode": "responsibility",
+  "intent_tiebreak_margin": 0.07,
+  "action_selection_topk": 3,
+  "eval_seed_groups": [1706],
+  "scenario_eval_seed_offsets": {
+    "unseen_seed_eval": 100
+  },
+  "eval_scenarios": [
+    "default_eval",
+    "mission_preference_shift",
+    "unseen_seed_eval"
+  ],
+  "variants": [
+    {
+      "name": "s4_t1_rule_warmstart_1x500",
+      "mediator_mode": "scenario4_rule",
+      "scenario4_topology_mask_mode": "off",
+      "scenario4_role_prior_coef": 0.0,
+      "scenario4_hybrid_proposal": "off"
+    }
+  ]
+}

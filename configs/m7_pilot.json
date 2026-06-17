@@ -1,0 +1,29 @@
+{
+  "project_root": "/home/waylandlee/research-proposal/cage4-eahmarl",
+  "out_dir": "/home/waylandlee/research-proposal/cage4-eahmarl/runs",
+  "tag": "m7_pilot",
+  "algorithms": ["mappo", "hmarl", "graph_hmarl"],
+  "seeds": [701],
+  "eval_scenarios": [
+    "default_eval",
+    "host_alert_order_perturb"
+  ],
+  "learning_budget": {
+    "updates": 10,
+    "rollout_steps": 16,
+    "episode_steps": 50,
+    "eval_episodes": 5
+  },
+  "baseline_budget": {
+    "episodes": 5,
+    "episode_steps": 50
+  },
+  "limit_overrides": {
+    "updates": 1,
+    "rollout_steps": 2,
+    "episode_steps": 5,
+    "eval_episodes": 1,
+    "baseline_episodes": 1
+  },
+  "ablations": []
+}

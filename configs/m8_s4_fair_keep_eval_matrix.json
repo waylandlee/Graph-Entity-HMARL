@@ -1,0 +1,65 @@
+{
+  "tag": "m8_s4_fair_keep_eval_matrix",
+  "checkpoint": "runs/m8_paper_table_confirm_train_graph_hmarl_graph_hmarl_personalized_dynamic_graph_history_pref_loss_tiebreak007_seed702/checkpoint.pt",
+  "train_seed": 702,
+  "out_dir": "/home/waylandlee/research-proposal/cage4-eahmarl/runs",
+  "episodes": 2,
+  "episode_steps": 500,
+  "preference_mode": "history_soft",
+  "head_mode": "personalized",
+  "mediator_mode": "rule",
+  "graph_mode": "dynamic",
+  "intent_selection_mode": "responsibility",
+  "intent_tiebreak_margin": 0.07,
+  "action_selection_topk": 3,
+  "eval_seed_groups": [
+    1706
+  ],
+  "scenario_eval_seed_offsets": {
+    "unseen_seed_eval": 100
+  },
+  "eval_scenarios": [
+    "default_eval",
+    "mission_preference_shift",
+    "unseen_seed_eval"
+  ],
+  "variants": [
+    {
+      "name": "s4_e0_original_rule",
+      "mediator_mode": "rule",
+      "scenario4_topology_mask_mode": "off",
+      "scenario4_role_prior_coef": 0.0
+    },
+    {
+      "name": "s4_e1_mask_soft_rule",
+      "mediator_mode": "rule",
+      "scenario4_topology_mask_mode": "soft",
+      "scenario4_role_prior_coef": 0.0
+    },
+    {
+      "name": "s4_e2_mask_hard_rule",
+      "mediator_mode": "rule",
+      "scenario4_topology_mask_mode": "hard",
+      "scenario4_role_prior_coef": 0.0
+    },
+    {
+      "name": "s4_e3_mask_soft_role010_rule",
+      "mediator_mode": "rule",
+      "scenario4_topology_mask_mode": "soft",
+      "scenario4_role_prior_coef": 0.1
+    },
+    {
+      "name": "s4_e4_mask_soft_role020_rule",
+      "mediator_mode": "rule",
+      "scenario4_topology_mask_mode": "soft",
+      "scenario4_role_prior_coef": 0.2
+    },
+    {
+      "name": "s4_e5_mask_soft_role010_s4mediator",
+      "mediator_mode": "scenario4_rule",
+      "scenario4_topology_mask_mode": "soft",
+      "scenario4_role_prior_coef": 0.1
+    }
+  ],
+  "record_intents": false
+}

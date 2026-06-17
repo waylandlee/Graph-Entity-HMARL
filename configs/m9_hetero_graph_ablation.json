@@ -1,0 +1,97 @@
+{
+  "project_root": "/home/waylandlee/research-proposal/cage4-eahmarl",
+  "out_dir": "/home/waylandlee/research-proposal/cage4-eahmarl/runs",
+  "tag": "m9_hetero_graph_ablation",
+  "algorithms": [],
+  "seeds": [702, 703],
+  "eval_seed_groups": [1701],
+  "scenario_eval_seed_offsets": {
+    "unseen_seed_eval": 100
+  },
+  "eval_scenarios": [
+    "default_eval",
+    "host_alert_order_perturb",
+    "mission_preference_shift",
+    "unseen_seed_eval"
+  ],
+  "learning_budget": {
+    "updates": 6,
+    "rollout_steps": 12,
+    "episode_steps": 60,
+    "eval_episodes": 4
+  },
+  "baseline_budget": {
+    "episodes": 4,
+    "episode_steps": 60
+  },
+  "limit_overrides": {
+    "updates": 1,
+    "rollout_steps": 2,
+    "episode_steps": 5,
+    "eval_episodes": 1,
+    "baseline_episodes": 1
+  },
+  "experiments": [
+    {
+      "name": "graph_hmarl_dynamic_m8_frozen_control",
+      "algorithm": "graph_hmarl",
+      "preference_mode": "history_soft",
+      "head_mode": "personalized",
+      "mediator_mode": "rule",
+      "graph_mode": "dynamic",
+      "graph_encoder": "simple",
+      "pref_loss_coef": 0.05,
+      "intent_selection_mode": "responsibility",
+      "intent_tiebreak_margin": 0.07
+    },
+    {
+      "name": "graph_hmarl_hetero_host_subnet",
+      "algorithm": "graph_hmarl",
+      "preference_mode": "history_soft",
+      "head_mode": "personalized",
+      "mediator_mode": "rule",
+      "graph_mode": "hetero_host_subnet",
+      "graph_encoder": "simple",
+      "pref_loss_coef": 0.05,
+      "intent_selection_mode": "responsibility",
+      "intent_tiebreak_margin": 0.07
+    },
+    {
+      "name": "graph_hmarl_hetero_host_subnet_agent",
+      "algorithm": "graph_hmarl",
+      "preference_mode": "history_soft",
+      "head_mode": "personalized",
+      "mediator_mode": "rule",
+      "graph_mode": "hetero_host_subnet_agent",
+      "graph_encoder": "simple",
+      "pref_loss_coef": 0.05,
+      "intent_selection_mode": "responsibility",
+      "intent_tiebreak_margin": 0.07
+    },
+    {
+      "name": "graph_hmarl_hetero_host_subnet_mission",
+      "algorithm": "graph_hmarl",
+      "preference_mode": "history_soft",
+      "head_mode": "personalized",
+      "mediator_mode": "rule",
+      "graph_mode": "hetero_host_subnet_mission",
+      "graph_encoder": "simple",
+      "pref_loss_coef": 0.05,
+      "intent_selection_mode": "responsibility",
+      "intent_tiebreak_margin": 0.07
+    },
+    {
+      "name": "graph_hmarl_hetero_entity_graph",
+      "algorithm": "graph_hmarl",
+      "preference_mode": "history_soft",
+      "head_mode": "personalized",
+      "mediator_mode": "rule",
+      "graph_mode": "hetero_entity",
+      "graph_encoder": "simple",
+      "pref_loss_coef": 0.05,
+      "intent_selection_mode": "responsibility",
+      "intent_tiebreak_margin": 0.07
+    }
+  ],
+  "ablations": []
+}

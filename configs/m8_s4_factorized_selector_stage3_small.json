@@ -1,0 +1,70 @@
+{
+  "tag": "m8_s4_factorized_selector_stage3_small",
+  "checkpoint": "runs/m8_paper_table_confirm_train_graph_hmarl_graph_hmarl_personalized_dynamic_graph_history_pref_loss_tiebreak007_seed702/checkpoint.pt",
+  "train_seed": 702,
+  "out_dir": "/home/waylandlee/research-proposal/cage4-eahmarl/runs",
+  "episodes": 1,
+  "episode_steps": 500,
+  "record_intents": true,
+  "preference_mode": "history_soft",
+  "head_mode": "personalized",
+  "mediator_mode": "rule",
+  "graph_mode": "dynamic",
+  "intent_selection_mode": "responsibility",
+  "intent_tiebreak_margin": 0.07,
+  "action_selection_topk": 5,
+  "eval_seed_groups": [
+    1706
+  ],
+  "scenario_eval_seed_offsets": {
+    "unseen_seed_eval": 100
+  },
+  "eval_scenarios": [
+    "default_eval",
+    "mission_preference_shift",
+    "unseen_seed_eval"
+  ],
+  "variants": [
+    {
+      "name": "s4_f0_original_rule_top5",
+      "mediator_mode": "rule",
+      "scenario4_topology_mask_mode": "off",
+      "scenario4_role_prior_coef": 0.0,
+      "scenario4_hybrid_proposal": "off",
+      "factorized_selector_mode": "off"
+    },
+    {
+      "name": "s4_f1_factorized_rr_nonrr_candidate_top5",
+      "mediator_mode": "rule",
+      "scenario4_topology_mask_mode": "off",
+      "scenario4_role_prior_coef": 0.0,
+      "scenario4_hybrid_proposal": "off",
+      "factorized_selector_mode": "candidate_rr_first",
+      "factorized_selector_source": "candidate_top",
+      "factorized_selector_allowed_action_types": "Remove,Restore",
+      "factorized_selector_trigger_action_types": "Sleep,Monitor,Analyse,AllowTrafficZone,DeployDecoy"
+    },
+    {
+      "name": "s4_f2_factorized_rr_all_candidate_top5",
+      "mediator_mode": "rule",
+      "scenario4_topology_mask_mode": "off",
+      "scenario4_role_prior_coef": 0.0,
+      "scenario4_hybrid_proposal": "off",
+      "factorized_selector_mode": "candidate_rr_first",
+      "factorized_selector_source": "candidate_top",
+      "factorized_selector_allowed_action_types": "Remove,Restore",
+      "factorized_selector_trigger_action_types": "all"
+    },
+    {
+      "name": "s4_f3_factorized_restore_nonrr_candidate_top5",
+      "mediator_mode": "rule",
+      "scenario4_topology_mask_mode": "off",
+      "scenario4_role_prior_coef": 0.0,
+      "scenario4_hybrid_proposal": "off",
+      "factorized_selector_mode": "candidate_rr_first",
+      "factorized_selector_source": "candidate_top",
+      "factorized_selector_allowed_action_types": "Restore",
+      "factorized_selector_trigger_action_types": "Sleep,Monitor,Analyse,AllowTrafficZone,DeployDecoy"
+    }
+  ]
+}

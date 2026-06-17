@@ -1,0 +1,41 @@
+# Python caches and build output
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Virtual environments and local tooling
+.venv/
+venv/
+env/
+.idea/
+.vscode/
+.DS_Store
+
+# Local machine configuration
+configs/local_cc4.yaml
+
+# Experiment outputs, checkpoints, and generated artifacts
+runs/
+logs/
+checkpoints/
+wandb/
+outputs/
+*.pt
+*.pth
+*.ckpt
+*.npz
+*.npy
+
+# Literature PDFs and non-source attachments
+docs/**/*.pdf
+
+# Accidental local scratch files
+Restore

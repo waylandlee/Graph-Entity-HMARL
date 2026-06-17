@@ -1,0 +1,51 @@
+{
+  "tag": "m8_s4_r1_rule_baseline_matrix",
+  "out_dir": "/home/waylandlee/research-proposal/cage4-eahmarl/runs",
+  "episodes": 2,
+  "episode_steps": 500,
+  "pad_spaces": true,
+  "preference_mode": "history_soft",
+  "mediator_mode": "scenario4_rule",
+  "eval_seed_groups": [1706],
+  "scenario_eval_seed_offsets": {
+    "unseen_seed_eval": 100
+  },
+  "eval_scenarios": [
+    "default_eval",
+    "mission_preference_shift",
+    "unseen_seed_eval"
+  ],
+  "variants": [
+    {
+      "name": "s4_r1_existing_rule_s4mediator",
+      "method": "rule",
+      "mediator_mode": "scenario4_rule"
+    },
+    {
+      "name": "s4_r1_rhythm_remove_restore_s4mediator",
+      "method": "scenario4_rhythm",
+      "mediator_mode": "scenario4_rule",
+      "s4_remove_after_alert_steps": 1,
+      "s4_restore_after_remove_steps": 1,
+      "s4_restore_cooldown_steps": 10
+    },
+    {
+      "name": "s4_r1_rhythm_analyse_restore_s4mediator",
+      "method": "scenario4_rhythm",
+      "mediator_mode": "scenario4_rule",
+      "s4_analyse_before_remove": true,
+      "s4_remove_after_alert_steps": 2,
+      "s4_restore_after_remove_steps": 1,
+      "s4_restore_cooldown_steps": 10
+    },
+    {
+      "name": "s4_r1_rhythm_maint25_s4mediator",
+      "method": "scenario4_rhythm",
+      "mediator_mode": "scenario4_rule",
+      "s4_remove_after_alert_steps": 1,
+      "s4_restore_after_remove_steps": 1,
+      "s4_restore_cooldown_steps": 10,
+      "s4_maintenance_restore_interval": 25
+    }
+  ]
+}
